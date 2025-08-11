@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "category": "sci-fi",
+    "content": "The speed of light in a vacuum is approximately 299,792,458 meters per second.",
+    "source": "Physics Handbook",
+    "year": 1905,
+    "tags": ["physics", "light", "relativity"]
+  },
+  {
+    "id": 2,
+    "category": "philosophy",
+    "content": "Cogito, ergo sum (I think, therefore I am) is a philosophical proposition by René Descartes.",
+    "source": "Discourse on the Method",
+    "year": 1637,
+    "tags": ["descartes", "epistemology"]
+  },
+  {
+    "id": 3,
+    "category": "economics",
+    "content": "Supply and demand is an economic model of price determination in a market.",
+    "source": "Principles of Economics",
+    "year": 1890,
+    "tags": ["market", "microeconomics"]
+  },
+  {
+    "id": 4,
+    "category": "islam",
+    "content": "The Quran is the central religious text of Islam, believed by Muslims to be a revelation from God.",
+    "source": "Islamic Texts",
+    "year": null,
+    "tags": ["holy book", "religion"]
+  },
+  {
+    "id": 5,
+    "category": "sci-fi",
+    "content": "A black hole is a region of spacetime where gravity is so strong that nothing—no particles or even electromagnetic radiation such as light—can escape from it.",
+    "source": "General Relativity",
+    "year": 1915,
+    "tags": ["astronomy", "cosmology"]
+  },
+  {
+    "id": 6,
+    "category": "politics",
+    "content": "Democracy is a system of government where citizens exercise power either directly or through elected representatives.",
+    "source": "Various Political Theories",
+    "year": null,
+    "tags": ["government", "civics"]
+  }
+]
